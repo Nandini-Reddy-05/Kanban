@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    margin: 20px;
+}
+
+.board {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.column {
+    background: white;
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+    min-height: 400px;
+}
+
+.task-list {
+    min-height: 200px;
+}
+
+.task {
+    background: #f4f4f4;
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: grab;
+}
+
+.priority-High {
+    border-left: 6px solid red;
+}
+
+.priority-Medium {
+    border-left: 6px solid orange;
+}
+
+.priority-Low {
+    border-left: 6px solid green;
+}
+
+input, select {
+    padding: 6px;
+    margin-top: 5px;
+    width: 90%;
+}
+
+button {
+    padding: 6px 10px;
+    margin-top: 5px;
+    border: none;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
